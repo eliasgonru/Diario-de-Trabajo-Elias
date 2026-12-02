@@ -1,0 +1,76 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+.pagina-a {
+    height: 1600px;
+    background-image: url("imgs/Mundial-2026.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.pagina-b {
+    min-height: 100vh;
+    background-color: black;
+}
+
+video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.5;
+    z-index: 0;
+}
+
+header {
+    background-color: rgba(0, 0, 0, 0.8);
+    text-align: center;
+    padding: 30px;
+    position: relative;
+    z-index: 1;
+}
+
+header h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+main {
+    text-align: center;
+    padding: 100px 20px;
+    position: relative;
+    z-index: 1;
+}
+
+main h2 {
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+main p {
+    font-size: 20px;
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.6;
+}
+
+footer {
+    background-color: rgba(0, 0, 0, 0.8);
+    text-align: center;
+    padding: 25px;
+    position: relative;
+    z-index: 1;
+    margin-top: 200px;
+}

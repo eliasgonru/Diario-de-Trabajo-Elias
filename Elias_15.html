@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="Elias_15.css">
+</head>
+<body>
+    <main>
+        <fieldset class="formulario">
+            <legend>Datos personales</legend>
+
+            <label for="nombre">Tu nombre:</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre">
+
+            <label for="contraseña">Contraseña: </label>
+            <input type="password" id="contraseña" name="contraseña" placeholder="Tu contraseña" required>
+
+            <label for="email">Tu email:</label> 
+            <input type="text" id="email" name="email" placeholder="Correro electrónico">
+
+            <label for="telefono">Tu teléfono</label> 
+            <input type="number" id="telefono" name="telefono" placeholder="Teléfono" minlength="9">
+
+            <textarea name="mensaje" id="mensaje" rows="10" cols="30" placeholder="Escribe tu mensaje aquí"></textarea>
+
+            <select name="pais" id="pais">
+                <option value="españa" selected>España</option> 
+                <option value="francia">Francia</option> 
+                <option value="argentina">Argentina</option> 
+                <option value="portugal">Portugal</option> 
+                <option value="brasil">Brasil</option>
+            </select>
+
+            <input type="file" id="fichero" name="fichero">
+            <input type="date" id="fecha" name="fecha">
+            <input type="color" id="color" name="color">
+            <input type="range" id="rango" name="rango" value="100">
+
+            <div class="botones">
+                <input class="boton" type="reset" value="Limpiar"> 
+                <input class="boton" type="submit" value="Enviar">
+            </div>
+        </fieldset>
+    </main>
+</body>
+</html>
+

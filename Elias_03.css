@@ -1,0 +1,10 @@
+body{
+    background-color: rgb(225, 255, 156);
+}
+
+p{
+    border-style: solid;
+    border-radius: 15px;
+    background-color: azure;
+    
+}

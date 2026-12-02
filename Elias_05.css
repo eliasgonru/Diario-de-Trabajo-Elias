@@ -1,0 +1,52 @@
+/*
+    Bolas Flotantes
+*/
+
+*{
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+#LineaNegra{
+    background-color: black;
+    color: white;
+    padding: 50px;
+}
+
+#BolaAzul{
+    background-color: dodgerblue;
+    padding: 90px;
+    float: left;
+    border-radius: 100%;
+    margin: 25px;
+}
+
+#BolaAmarilla{
+    background-color: rgb(248, 250, 115);
+    padding: 90px;
+    float: left;
+    border-radius: 100%;
+    margin: 25px;
+}
+
+#BolaRoja{
+    background-color: crimson;
+    padding: 90px;
+    float: left;
+    border-radius: 100%;
+    margin: 25px;
+}
+
+#BolaAzulDos{
+    background-color: rgb(38, 228, 228);
+    padding: 90px;
+    float: left;
+    border-radius: 100%;
+    margin: 25px;
+}
+
+#LineaVerde{
+    background-color: palegreen;
+    padding: 50px;
+    clear: both;
+}

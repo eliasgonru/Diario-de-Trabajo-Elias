@@ -1,0 +1,123 @@
+/*
+    Menús
+*/
+
+*{
+    box-sizing: border-box;
+    margin: 0px;
+}
+
+body{
+    background-color: darkgrey;
+}
+
+.menuH{
+    overflow: hidden;
+    border: 5px double;
+}
+
+img{
+    float: left;
+    width: 74%;
+    border: 5px double;
+}
+
+.menuH a{
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    float: left;
+    padding: 20px;
+    width: 25%;
+    text-align: center;
+}
+
+.menuH a:hover{
+    background-color: white;
+    color: black;
+}
+
+.menuV a{
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+    display: block;
+}
+
+.menuV a:hover{
+    background-color: white;
+    color: black;
+}
+
+.menuV {
+    float: left;
+    width: 26%;
+    overflow: hidden;
+    border: 5px double;
+}
+
+h1{
+    text-align: center;
+    margin-top: 20px;
+    color: azure;
+    text-shadow: black 1px 1px 2px;
+}
+
+.menuFlex{
+    display: flex;
+    justify-content: space-around; 
+    width: 80%;
+    margin: 20px auto;
+    overflow: hidden;
+    border-top: 2px black solid;
+}
+
+.menuFlex a:first-child, .menuGrid a:first-child{
+    border-bottom-left-radius: 20px;
+}
+
+.menuFlex a:last-child, .menuGrid a:last-child{
+    border-bottom-right-radius: 20px;
+}
+
+.menuFlex a:nth-child(2), .menuGrid a:nth-child(2){
+    background-color: rgb(95, 95, 95);
+}
+
+.menuFlex a{
+    text-decoration: none;
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    padding: 20px;
+    text-align: center;
+    flex-grow: 1;
+}
+
+.menuFlex a:hover{
+    background-color: white;
+    border-bottom: 1px solid black;
+    color: black;
+}
+
+.menuGrid{
+    width: 80%;
+    margin: 20px auto;
+    overflow: hidden;
+    border-top: 2px solid black;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+}
+
+.menuGrid a{
+    text-decoration: none;
+    background-color: black;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.menuGrid a:hover{
+    background-color: white;
+    color: black;
+}

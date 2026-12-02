@@ -1,0 +1,129 @@
+*{
+    box-sizing: border-box;
+}
+
+h1{
+    text-align: center;
+}
+
+section{
+    width: 70%;
+    margin: auto;
+    border: dashed;
+    padding: 15px;
+}
+
+.listaDesordenada{
+    background-color: bisque;
+    
+}
+
+.discoduro{
+    list-style-type: none;
+    background-image: url(./imgs/Discoduro-removebg-preview.png);
+    background-size: 30px;
+    background-repeat: no-repeat;
+    background-position: left center;
+	background-position-x: -5px;
+    padding: 0px 0px 0px 25px;
+
+}
+
+.fuente{
+    list-style-type: none;
+    background-image: url(./imgs/F.A-removebg-preview.png);
+    background-size: 30px;
+    background-repeat: no-repeat;
+    background-position: left center;
+	background-position-x: -5px;
+    padding: 0px 0px 0px 25px;
+}
+
+.gpu{
+    list-style-type: none;
+    background-image: url(./imgs/GPU-removebg-preview.png);
+    background-size: 30px;
+    background-repeat: no-repeat;
+    background-position: left center;
+	background-position-x: -5px;
+    padding: 0px 0px 0px 25px;
+}
+
+.procesador{
+    list-style-type: none;
+    background-image: url(./imgs/I9Ultra-removebg-preview.png);
+    background-size: 30px;
+    background-repeat: no-repeat;
+    background-position: left center;
+	background-position-x: -5px;
+    padding: 0px 0px 0px 25px;
+}
+
+.placabase{
+    list-style-type: none;
+    background-image: url(./imgs/Placa\ Base.png);
+    background-size: 30px;
+    background-repeat: no-repeat;
+    background-position: left center;
+	background-position-x: -5px;
+    padding: 0px 0px 0px 25px;
+}
+
+.memoria{
+    list-style-type: none;
+    background-image: url(./imgs/RAM-removebg-preview.png);
+    background-size: 30px;
+    background-repeat: no-repeat;
+    background-position: left center;
+	background-position-x: -5px;
+    padding: 0px 0px 0px 25px;
+}
+
+.raton{
+    list-style-type: none;
+    background-image: url(./imgs/Ratón-removebg-preview.png);
+    background-size: 30px;
+    background-repeat: no-repeat;
+    background-position: left center;
+	background-position-x: -5px;
+    padding: 0px 0px 0px 25px;
+}
+
+.teclado{
+    list-style-type: none;
+    background-image: url(./imgs/Teclado-removebg-preview.png);
+    background-size: 30px;
+    background-repeat: no-repeat;
+    background-position: left center;
+	background-position-x: -5px;
+    padding: 0px 0px 0px 25px;
+}
+
+.torre{
+    list-style-type: none;
+    background-image: url(./imgs/TorrePC-removebg-preview.png);
+    background-size: 30px;
+    background-repeat: no-repeat;
+    background-position: left center;
+	background-position-x: -5px;
+    padding: 0px 0px 0px 25px;
+}
+
+.sistemaoperativo{
+    list-style-type: none;
+    background-image: url(./imgs/windows-11-pro-retail-removebg-preview.png);
+    background-size: 30px;
+    background-repeat: no-repeat;
+    background-position: left center;
+	background-position-x: -5px;
+    padding: 0px 0px 0px 25px;
+}
+
+.listaNumerada{
+    background-color: rgb(120, 194, 255);
+    
+}
+
+.listaDefiniciones{
+    background-color: lightgreen;
+}

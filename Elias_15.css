@@ -1,0 +1,50 @@
+
+body {
+    font-family: Arial;
+    background-color: #222;
+    color: white;
+}
+
+main {
+    width: 400px;
+    margin: 30px auto;
+}
+
+.formulario {
+    background-color: #444;
+    border: 2px solid #168cff;
+    padding: 20px;
+}
+
+legend {
+    color: #168cff;
+    font-weight: bold;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input, textarea, select {
+    margin-top: 5px;
+    padding: 8px;
+    background-color: #ddd;
+    border: none;
+}
+
+.botones {
+    margin-top: 15px;
+}
+
+.boton {
+    background-color: #168cff;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.boton:hover {
+    background-color: #005bb5;
+}
